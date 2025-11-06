@@ -1,1 +1,1 @@
-# Anime-search-engines-
+# Anime-search-engines-anime-search-frontend/ ├── index.html              ✅ Main webpage ├── css/ │   ├── main.css           ✅ Core styling │   ├── components.css     ✅ Card designs │   ├── animations.css     ✅ Magic animations │   └── themes.css         ✅ 11 themes └── js/     ├── app.js             ✅ Main functionality     ├── search.js          ✅ Search features     ├── filters.js         ✅ Filter sys
